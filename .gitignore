@@ -1,0 +1,41 @@
+# Large files and datasets
+UIEB/
+dataset/
+*.pth
+*.pt
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output directories
+Real-ESRGAN/experiments/
+Real-ESRGAN/results_pretrained/
+Real-ESRGAN/results_finetuned/
+Real-ESRGAN/demo_output/
+Real-ESRGAN/test_checkpoints/
+Real-ESRGAN/comparisons/
+Real-ESRGAN/sample_lr/
+Real-ESRGAN/tb_logger/
+Real-ESRGAN/inputs/
+Real-ESRGAN/.git/
+
+# Misc
+unwanted/
+*.log
